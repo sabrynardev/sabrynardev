@@ -110,9 +110,6 @@ App de pedidos para restaurante: cardápio, pagamento via Pix, divisão de conta
 
 <div align="center">
 
-![Sabryna's GitHub stats](https://github-readme-stats.vercel.app/api?username=sabrynardev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050505&title_color=8B5CF6&icon_color=00E5FF&text_color=e5e5e5)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sabrynardev&layout=compact&theme=tokyonight&hide_border=true&bg_color=050505&title_color=8B5CF6&text_color=e5e5e5)
 
 </div>
 
