@@ -30,10 +30,10 @@ const sabryna = {
 ```
 
 - 🔭 Atualmente construindo vários projetos próprios: um site de assessoria digital, um sistema de gestão de aluguel de imóveis e um sistema de pedidos por tablet para restaurantes
-- > Aprendendo cada vez mais sobre integração de bancos de dados e automações
-- > Aberta a colaborar em projetos web criativos e com propósito
-- > Pergunte-me sobre React, Tailwind, Lovable ou fluxos de produto
-- > Me encontre pelo portfólio: [sabrinardev.lovable.app](https://sabrinardev.lovable.app)
+-  Aprendendo cada vez mais sobre integração de bancos de dados e automações
+-  Aberta a colaborar em projetos web criativos e com propósito
+-  Pergunte-me sobre React, Tailwind, Lovable ou fluxos de produto
+-  Me encontre pelo portfólio: [sabrinardev.lovable.app](https://sabrinardev.lovable.app)
 - ⚡ Fun fact: transformo fluxogramas e ideias soltas em produtos funcionais
 
 <br>
@@ -67,9 +67,9 @@ Sistema web para proprietários e inquilinos: contratos, pagamentos, cobrança a
 </td>
 <td width="33%" valign="top" align="center">
 
-**◆ Pedido por Tablet ◆**
+**◆ Smarket ◆**
 
-App de pedidos para restaurante: cardápio, pagamento via Pix, divisão de conta e painel admin.
+App de lista de supermercado Expo
 
 <img src="https://img.shields.io/badge/Node.js-8B5CF6?style=flat-square&labelColor=050505" /> <img src="https://img.shields.io/badge/JavaScript-00E5FF?style=flat-square&labelColor=050505" />
 
