@@ -30,10 +30,10 @@ const sabryna = {
 ```
 
 - 🔭 Atualmente construindo vários projetos próprios: um site de assessoria digital, um sistema de gestão de aluguel de imóveis e um sistema de pedidos por tablet para restaurantes
-- 🌱 Aprendendo cada vez mais sobre integração de bancos de dados e automações
-- 👯 Aberta a colaborar em projetos web criativos e com propósito
-- 💬 Pergunte-me sobre React, Tailwind, Lovable ou fluxos de produto
-- 📫 Me encontre pelo portfólio: [sabrinardev.lovable.app](https://sabrinardev.lovable.app)
+- > Aprendendo cada vez mais sobre integração de bancos de dados e automações
+- > Aberta a colaborar em projetos web criativos e com propósito
+- > Pergunte-me sobre React, Tailwind, Lovable ou fluxos de produto
+- > Me encontre pelo portfólio: [sabrinardev.lovable.app](https://sabrinardev.lovable.app)
 - ⚡ Fun fact: transformo fluxogramas e ideias soltas em produtos funcionais
 
 <br>
